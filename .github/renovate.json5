@@ -12,6 +12,11 @@
   commitMessageTopic: '{{depName}}',
   packageRules: [
     {
+      description: 'engines states the oldest supported version: never raise it just because a newer release exists.',
+      matchDepTypes: ['engines'],
+      rangeStrategy: 'replace',
+    },
+    {
       description: '@famiglio/prettier-config 2.0.0 requires exactly prettier 3.10.1.',
       matchPackageNames: ['prettier'],
       allowedVersions: '3.10.1',
