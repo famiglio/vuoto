@@ -1,13 +1,11 @@
 {
   "name": "vuoto",
   "private": true,
-  "packageManager": "pnpm@12.26.0",
-  "engines": {
-    "node": ">=26"
-  },
   "scripts": {
     "build": "turbo run build",
     "dev": "turbo run dev",
+    "format:check": "prettier --ignore-unknown --check .",
+    "format:fix": "prettier --ignore-unknown --write .",
     "lint": "turbo run lint",
     "lint:spelling": "cspell --no-progress --no-summary --validate-directives --show-suggestions .",
     "lint:types": "turbo run lint:types",
@@ -16,7 +14,13 @@
   "devDependencies": {
     "@famiglio/cspell-config": "catalog:",
     "@famiglio/editorconfig": "catalog:",
+    "@famiglio/prettier-config": "catalog:",
     "cspell": "catalog:",
+    "prettier": "catalog:",
     "turbo": "catalog:"
+  },
+  "packageManager": "pnpm@12.26.0",
+  "engines": {
+    "node": ">=26"
   }
 }
