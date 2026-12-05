@@ -12,10 +12,10 @@
     "lint": {
       "dependsOn": ["^build"]
     },
-    "test": {
+    "lint:types": {
       "dependsOn": ["^build"]
     },
-    "typecheck": {
+    "test": {
       "dependsOn": ["^build"]
     }
   }
