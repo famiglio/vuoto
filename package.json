@@ -1,18 +1,41 @@
 {
   "name": "vuoto",
   "private": true,
+  "scripts": {
+    "build": "turbo run build",
+    "commit": "czg",
+    "dev": "turbo run dev",
+    "format:check": "prettier --ignore-unknown --check .",
+    "format:fix": "prettier --ignore-unknown --write .",
+    "lint:check": "eslint --no-warn-ignored . && pnpm format:check && pnpm lint:spelling && pnpm lint:types",
+    "lint:fix": "eslint --fix --no-warn-ignored . && pnpm format:fix",
+    "lint:spelling": "cspell --no-progress --no-summary --validate-directives --show-suggestions .",
+    "lint:types": "tsc6 -p tsconfig.json && turbo run lint:types",
+    "prepare": "lefthook install",
+    "test": "turbo run test"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "catalog:",
+    "@commitlint/config-conventional": "catalog:",
+    "@famiglio/commitlint-config": "catalog:",
+    "@famiglio/cspell-config": "catalog:",
+    "@famiglio/cz-config": "catalog:",
+    "@famiglio/editorconfig": "catalog:",
+    "@famiglio/eslint-plugin": "catalog:",
+    "@famiglio/prettier-config": "catalog:",
+    "@famiglio/typescript-config": "catalog:",
+    "@famiglio/vscode-config": "catalog:",
+    "@types/node": "catalog:",
+    "cspell": "catalog:",
+    "czg": "catalog:",
+    "eslint": "catalog:",
+    "lefthook": "catalog:",
+    "prettier": "catalog:",
+    "turbo": "catalog:",
+    "typescript": "catalog:"
+  },
   "packageManager": "pnpm@12.26.0",
   "engines": {
     "node": ">=26"
-  },
-  "scripts": {
-    "build": "turbo run build",
-    "dev": "turbo run dev",
-    "lint": "turbo run lint",
-    "test": "turbo run test",
-    "typecheck": "turbo run typecheck"
-  },
-  "devDependencies": {
-    "turbo": "2.11.13"
   }
 }
