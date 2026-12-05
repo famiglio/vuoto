@@ -9,10 +9,12 @@ It already checks code, formatting, spelling, types, and commit messages. Add ap
 You need Node.js 26 (see `.nvmrc`) and pnpm 12.26.0 (see `packageManager` in `package.json`).
 
 ```bash
+curl -fsSL https://get.pnpm.io/install.sh | env PNPM_VERSION=12.26.0 sh -
 nvm install
-npm install --global pnpm@12.26.0
 pnpm install
 ```
+
+The first command installs pnpm. For other ways, see [Installation](docs/installation.md#install-pnpm).
 
 `pnpm install` also installs the Git hooks.
 

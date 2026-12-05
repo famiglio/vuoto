@@ -7,7 +7,17 @@
 | Node.js | 26.14.0 for development, 26 or later to run | `.nvmrc`, `engines` in `package.json` |
 | pnpm    | 12.26.0                                     | `packageManager` in `package.json`    |
 
-Node.js 26 no longer includes Corepack, so install pnpm with npm.
+## Install pnpm
+
+Install pnpm 12.26.0 with the standalone script, as the [pnpm documentation](https://pnpm.io/installation) recommends. It needs no Node.js:
+
+```bash
+curl -fsSL https://get.pnpm.io/install.sh | env PNPM_VERSION=12.26.0 sh -
+```
+
+- Without `curl`, use `wget -qO- https://get.pnpm.io/install.sh | env PNPM_VERSION=12.26.0 sh -`.
+- With npm, run `npm install --global pnpm@12.26.0`.
+- Never run `pnpm self-update` in the repository: there it changes the `packageManager` pin in `package.json` instead of your installed pnpm. Renovate updates that pin.
 
 ## Set up the repository
 
@@ -15,7 +25,6 @@ Node.js 26 no longer includes Corepack, so install pnpm with npm.
 git clone https://github.com/famiglio/vuoto.git
 cd vuoto
 nvm install
-npm install --global pnpm@12.26.0
 pnpm install
 ```
 
