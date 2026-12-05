@@ -12,6 +12,16 @@
   commitMessageTopic: '{{depName}}',
   packageRules: [
     {
+      description: '@famiglio/prettier-config 2.0.0 requires exactly prettier 3.10.1.',
+      matchPackageNames: ['prettier'],
+      allowedVersions: '3.10.1',
+    },
+    {
+      description: 'typescript-eslint in @famiglio/eslint-plugin 2.0.0 supports TypeScript below 6.1.0. Only the TypeScript 6 alias: @typescript/native is TypeScript 7.',
+      matchPackageNames: ['@typescript/typescript6'],
+      allowedVersions: '<6.1.0',
+    },
+    {
       description: '@famiglio/commitlint-config does not allow the deps scope.',
       matchPackageNames: ['*'],
       semanticCommitType: 'build',
