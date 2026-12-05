@@ -1,5 +1,5 @@
 {
-  "name": "vuoto",
+  "name": "@famiglio/vuoto-workspace",
   "private": true,
   "scripts": {
     "build": "turbo run build",
