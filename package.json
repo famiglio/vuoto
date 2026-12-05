@@ -9,10 +9,13 @@
     "build": "turbo run build",
     "dev": "turbo run dev",
     "lint": "turbo run lint",
+    "lint:spelling": "cspell --no-progress --no-summary --validate-directives --show-suggestions .",
     "lint:types": "turbo run lint:types",
     "test": "turbo run test"
   },
   "devDependencies": {
+    "@famiglio/cspell-config": "catalog:",
+    "cspell": "catalog:",
     "turbo": "catalog:"
   }
 }

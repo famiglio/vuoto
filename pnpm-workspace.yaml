@@ -3,4 +3,6 @@ packages:
   - packages/*
 
 catalog:
+  '@famiglio/cspell-config': 2.0.0
+  'cspell': 10.7.0
   turbo: 2.11.13
