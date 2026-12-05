@@ -184,58 +184,58 @@ settings:
 catalogs:
   default:
     '@commitlint/cli':
-      specifier: 21.3.0
+      specifier: ^21.3.0
       version: 21.3.0
     '@commitlint/config-conventional':
-      specifier: 21.3.0
+      specifier: ^21.3.0
       version: 21.3.0
     '@famiglio/commitlint-config':
-      specifier: 2.0.0
+      specifier: ^2.0.0
       version: 2.0.0
     '@famiglio/cspell-config':
-      specifier: 2.0.0
+      specifier: ^2.0.0
       version: 2.0.0
     '@famiglio/cz-config':
-      specifier: 2.0.0
+      specifier: ^2.0.0
       version: 2.0.0
     '@famiglio/editorconfig':
-      specifier: 2.0.0
+      specifier: ^2.0.0
       version: 2.0.0
     '@famiglio/eslint-plugin':
-      specifier: 2.0.0
+      specifier: ^2.0.0
       version: 2.0.0
     '@famiglio/prettier-config':
-      specifier: 2.0.0
+      specifier: ^2.0.0
       version: 2.0.0
     '@famiglio/typescript-config':
-      specifier: 2.0.0
+      specifier: ^2.0.0
       version: 2.0.0
     '@famiglio/vscode-config':
-      specifier: 2.0.0
+      specifier: ^2.0.0
       version: 2.0.0
     '@types/node':
-      specifier: 26.6.11
+      specifier: ^26.6.11
       version: 26.6.11
     cspell:
-      specifier: 10.7.0
+      specifier: ^10.7.0
       version: 10.7.0
     czg:
-      specifier: 1.14.1
+      specifier: ^1.14.1
       version: 1.14.1
     eslint:
-      specifier: 10.16.0
+      specifier: ^10.16.0
       version: 10.16.0
     lefthook:
-      specifier: 2.3.1
+      specifier: ^2.3.1
       version: 2.3.1
     prettier:
       specifier: 3.10.1
       version: 3.10.1
     turbo:
-      specifier: 2.11.13
+      specifier: ^2.11.13
       version: 2.11.13
     typescript:
-      specifier: npm:@typescript/typescript6@6.0.2
+      specifier: npm:@typescript/typescript6@^6.0.2
       version: 6.0.2
 
 importers:
