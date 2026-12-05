@@ -15,6 +15,7 @@
   },
   "devDependencies": {
     "@famiglio/cspell-config": "catalog:",
+    "@famiglio/editorconfig": "catalog:",
     "cspell": "catalog:",
     "turbo": "catalog:"
   }

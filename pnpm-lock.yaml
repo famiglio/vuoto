@@ -186,6 +186,9 @@ catalogs:
     '@famiglio/cspell-config':
       specifier: 2.0.0
       version: 2.0.0
+    '@famiglio/editorconfig':
+      specifier: 2.0.0
+      version: 2.0.0
     cspell:
       specifier: 10.7.0
       version: 10.7.0
@@ -200,6 +203,9 @@ importers:
       '@famiglio/cspell-config':
         specifier: 'catalog:'
         version: 2.0.0(cspell@10.7.0)
+      '@famiglio/editorconfig':
+        specifier: 'catalog:'
+        version: 2.0.0
       cspell:
         specifier: 'catalog:'
         version: 10.7.0
@@ -455,6 +461,9 @@ packages:
     resolution: {integrity: sha512-vYxZnwowaYgJslIAoLd5iV39sic8Ell11vekd9eoYcCO8ixHyWBgF8F/JZoiLeAhrtWGV8g+hwJgKbqB5fE1uA==}
     peerDependencies:
       cspell: ^10.6.0
+
+  '@famiglio/editorconfig@2.0.0':
+    resolution: {integrity: sha512-JiUvGZiHm0s0FPmX42N0vvUuxHI74yCoavkW43BJV0Ix8orYxm8wod6I4386c7qsBFb//FmjoeanuKEpP4O44Q==}
 
   '@famiglio/shared-spells@2.0.0':
     resolution: {integrity: sha512-SewDiwBuvOlshPO774EFKmjaiUZa/7JxmRy/TLuwRo+EcOxb+sORRWc/Ssot8ljtws7mwnRA+SZ3so0huz+RHg==}
@@ -893,6 +902,8 @@ snapshots:
       '@cspell/dict-it-it': 3.1.7
       '@famiglio/shared-spells': 2.0.0
       cspell: 10.7.0
+
+  '@famiglio/editorconfig@2.0.0': {}
 
   '@famiglio/shared-spells@2.0.0': {}
 
