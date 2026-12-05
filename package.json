@@ -9,7 +9,7 @@
     "lint:check": "eslint --no-warn-ignored . && pnpm format:check && pnpm lint:spelling && pnpm lint:types",
     "lint:fix": "eslint --fix --no-warn-ignored . && pnpm format:fix",
     "lint:spelling": "cspell --no-progress --no-summary --validate-directives --show-suggestions .",
-    "lint:types": "turbo run lint:types",
+    "lint:types": "tsc6 -p tsconfig.json && turbo run lint:types",
     "test": "turbo run test"
   },
   "devDependencies": {
@@ -17,6 +17,8 @@
     "@famiglio/editorconfig": "catalog:",
     "@famiglio/eslint-plugin": "catalog:",
     "@famiglio/prettier-config": "catalog:",
+    "@famiglio/typescript-config": "catalog:",
+    "@types/node": "catalog:",
     "cspell": "catalog:",
     "eslint": "catalog:",
     "prettier": "catalog:",
