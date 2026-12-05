@@ -20,7 +20,7 @@ catalog:
   lefthook: 2.3.1
   prettier: 3.10.1
   turbo: 2.11.13
-  typescript: npm:@typescript/typescript6@6.0.2
+  typescript: npm:@typescript/typescript6@^6.0.2
 
 publicHoistPattern:
   - '*prettier-plugin-*'

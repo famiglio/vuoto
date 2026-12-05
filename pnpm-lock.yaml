@@ -235,7 +235,7 @@ catalogs:
       specifier: 2.11.13
       version: 2.11.13
     typescript:
-      specifier: npm:@typescript/typescript6@6.0.2
+      specifier: npm:@typescript/typescript6@^6.0.2
       version: 6.0.2
 
 importers:
