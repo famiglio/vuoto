@@ -1,9 +1,15 @@
 /**
- * @file czg configuration of the repository.
+ * @file czg commit prompt configuration for the vuoto monorepo.
+ * Documentation: https://cz-git.qbb.sh/config/
  */
+import { definePrompt } from 'czg';
+import { config } from '@famiglio/cz-config';
 
 /**
- * The commit prompt of `@famiglio/cz-config`, which writes messages that
- * Commitlint accepts. Run it with `pnpm commit`.
+ * The commit prompt of `@famiglio/cz-config`, with the emoji after the type,
+ * such as `feat: ✨ add a page`. Run it with `pnpm commit`.
  */
-export { default } from '@famiglio/cz-config';
+export default definePrompt({
+  ...config,
+  useEmoji: true,
+});
