@@ -3,6 +3,9 @@ packages:
   - packages/*
 
 catalog:
+  '@commitlint/cli': 21.3.0
+  '@commitlint/config-conventional': 21.3.0
+  '@famiglio/commitlint-config': 2.0.0
   '@famiglio/cspell-config': 2.0.0
   '@famiglio/editorconfig': 2.0.0
   '@famiglio/eslint-plugin': 2.0.0

@@ -13,6 +13,9 @@
     "test": "turbo run test"
   },
   "devDependencies": {
+    "@commitlint/cli": "catalog:",
+    "@commitlint/config-conventional": "catalog:",
+    "@famiglio/commitlint-config": "catalog:",
     "@famiglio/cspell-config": "catalog:",
     "@famiglio/editorconfig": "catalog:",
     "@famiglio/eslint-plugin": "catalog:",
