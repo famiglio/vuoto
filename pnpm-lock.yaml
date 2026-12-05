@@ -195,6 +195,9 @@ catalogs:
     '@famiglio/cspell-config':
       specifier: 2.0.0
       version: 2.0.0
+    '@famiglio/cz-config':
+      specifier: 2.0.0
+      version: 2.0.0
     '@famiglio/editorconfig':
       specifier: 2.0.0
       version: 2.0.0
@@ -213,6 +216,9 @@ catalogs:
     cspell:
       specifier: 10.7.0
       version: 10.7.0
+    czg:
+      specifier: 1.14.1
+      version: 1.14.1
     eslint:
       specifier: 10.16.0
       version: 10.16.0
@@ -242,6 +248,9 @@ importers:
       '@famiglio/cspell-config':
         specifier: 'catalog:'
         version: 2.0.0(cspell@10.7.0)
+      '@famiglio/cz-config':
+        specifier: 'catalog:'
+        version: 2.0.0(czg@1.14.1)
       '@famiglio/editorconfig':
         specifier: 'catalog:'
         version: 2.0.0
@@ -260,6 +269,9 @@ importers:
       cspell:
         specifier: 'catalog:'
         version: 10.7.0
+      czg:
+        specifier: 'catalog:'
+        version: 1.14.1
       eslint:
         specifier: 'catalog:'
         version: 10.16.0(jiti@2.7.0)
@@ -784,6 +796,11 @@ packages:
     resolution: {integrity: sha512-vYxZnwowaYgJslIAoLd5iV39sic8Ell11vekd9eoYcCO8ixHyWBgF8F/JZoiLeAhrtWGV8g+hwJgKbqB5fE1uA==}
     peerDependencies:
       cspell: ^10.6.0
+
+  '@famiglio/cz-config@2.0.0':
+    resolution: {integrity: sha512-aFEf7nCBDmum7zMsaX6wH1xZvvBf725lPrOlUY88sX2KpwOF7DDUIC9Z2L2W68rIZWFZr4zUkw29Wj5mAzekew==}
+    peerDependencies:
+      czg: ^1.14.1
 
   '@famiglio/editorconfig@2.0.0':
     resolution: {integrity: sha512-JiUvGZiHm0s0FPmX42N0vvUuxHI74yCoavkW43BJV0Ix8orYxm8wod6I4386c7qsBFb//FmjoeanuKEpP4O44Q==}
@@ -1433,6 +1450,11 @@ packages:
   cspell@10.7.0:
     resolution: {integrity: sha512-FsWEEjv/96sm/s+B7rNyfpn75JR7Aj/T1NHmItKWh6+Tsw9WqWHfAAAT7wU3i7EoBFQnXU/3oQScdgen4maufg==}
     engines: {node: '>=22.18.0'}
+    hasBin: true
+
+  czg@1.14.1:
+    resolution: {integrity: sha512-En1vawZd5zeJUrVuD8d8PRMLNhbEnn1xJv3dig0CXUMT2BaWVT4+2r1/gqR8AUnNC6+K08SEKtfHoLEu9om05w==}
+    engines: {node: '>=v12.20.0'}
     hasBin: true
 
   debug@4.4.3:
@@ -3094,6 +3116,11 @@ snapshots:
       '@famiglio/shared-spells': 2.0.0
       cspell: 10.7.0
 
+  '@famiglio/cz-config@2.0.0(czg@1.14.1)':
+    dependencies:
+      '@famiglio/shared-spells': 2.0.0
+      czg: 1.14.1
+
   '@famiglio/editorconfig@2.0.0': {}
 
   '@famiglio/eslint-plugin-vuoto@2.0.0(eslint@10.16.0(jiti@2.7.0))':
@@ -3706,6 +3733,8 @@ snapshots:
       flatted: 3.6.0
       semver: 7.8.6
       tinyglobby: 0.2.17
+
+  czg@1.14.1: {}
 
   debug@4.4.3:
     dependencies:
