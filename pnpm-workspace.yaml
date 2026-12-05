@@ -14,6 +14,7 @@ catalog:
   '@famiglio/typescript-config': 2.0.0
   '@famiglio/vscode-config': 2.0.0
   '@types/node': 26.6.11
+  '@typescript/native': npm:typescript@7.1.0-beta
   'cspell': 10.7.0
   czg: 1.14.1
   eslint: 10.16.0
