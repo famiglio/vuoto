@@ -11,6 +11,7 @@
     "lint:fix": "eslint --fix --no-warn-ignored . && pnpm format:fix",
     "lint:spelling": "cspell --no-progress --no-summary --validate-directives --show-suggestions .",
     "lint:types": "tsc6 -p tsconfig.json && turbo run lint:types",
+    "prepare": "lefthook install",
     "test": "turbo run test"
   },
   "devDependencies": {
@@ -27,6 +28,7 @@
     "cspell": "catalog:",
     "czg": "catalog:",
     "eslint": "catalog:",
+    "lefthook": "catalog:",
     "prettier": "catalog:",
     "turbo": "catalog:",
     "typescript": "catalog:"
