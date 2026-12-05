@@ -6,7 +6,8 @@
     "dev": "turbo run dev",
     "format:check": "prettier --ignore-unknown --check .",
     "format:fix": "prettier --ignore-unknown --write .",
-    "lint": "turbo run lint",
+    "lint:check": "eslint --no-warn-ignored . && pnpm format:check && pnpm lint:spelling && pnpm lint:types",
+    "lint:fix": "eslint --fix --no-warn-ignored . && pnpm format:fix",
     "lint:spelling": "cspell --no-progress --no-summary --validate-directives --show-suggestions .",
     "lint:types": "turbo run lint:types",
     "test": "turbo run test"
@@ -14,10 +15,13 @@
   "devDependencies": {
     "@famiglio/cspell-config": "catalog:",
     "@famiglio/editorconfig": "catalog:",
+    "@famiglio/eslint-plugin": "catalog:",
     "@famiglio/prettier-config": "catalog:",
     "cspell": "catalog:",
+    "eslint": "catalog:",
     "prettier": "catalog:",
-    "turbo": "catalog:"
+    "turbo": "catalog:",
+    "typescript": "catalog:"
   },
   "packageManager": "pnpm@12.26.0",
   "engines": {
