@@ -181,12 +181,18 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+catalogs:
+  default:
+    turbo:
+      specifier: 2.11.13
+      version: 2.11.13
+
 importers:
 
   .:
     devDependencies:
       turbo:
-        specifier: 2.11.13
+        specifier: 'catalog:'
         version: 2.11.13
 
 packages:
