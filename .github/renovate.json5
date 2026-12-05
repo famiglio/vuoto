@@ -1,0 +1,35 @@
+{
+  $schema: 'https://docs.renovatebot.com/renovate-schema.json',
+  extends: ['config:recommended', 'helpers:pinGitHubActionDigests'],
+  schedule: ['before 6am on monday'],
+  labels: ['dependencies'],
+  minimumReleaseAge: '3 days',
+  prCreation: 'not-pending',
+  rangeStrategy: 'bump',
+  semanticCommits: 'enabled',
+  semanticCommitType: 'build',
+  semanticCommitScope: null,
+  commitMessageTopic: '{{depName}}',
+  packageRules: [
+    {
+      description: '@famiglio/commitlint-config does not allow the deps scope.',
+      matchPackageNames: ['*'],
+      semanticCommitType: 'build',
+      semanticCommitScope: null,
+    },
+    {
+      matchManagers: ['github-actions'],
+      semanticCommitType: 'ci',
+    },
+    {
+      matchManagers: ['npm'],
+      matchUpdateTypes: ['minor', 'patch'],
+      groupName: 'npm non-major dependencies',
+    },
+    {
+      matchManagers: ['github-actions'],
+      matchUpdateTypes: ['minor', 'patch', 'digest', 'pinDigest'],
+      groupName: 'GitHub Actions',
+    },
+  ],
+}
