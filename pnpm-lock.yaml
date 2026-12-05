@@ -210,6 +210,9 @@ catalogs:
     '@famiglio/typescript-config':
       specifier: 2.0.0
       version: 2.0.0
+    '@famiglio/vscode-config':
+      specifier: 2.0.0
+      version: 2.0.0
     '@types/node':
       specifier: 26.6.11
       version: 26.6.11
@@ -264,6 +267,9 @@ importers:
         specifier: 'catalog:'
         version: 2.0.0(prettier@3.10.1)
       '@famiglio/typescript-config':
+        specifier: 'catalog:'
+        version: 2.0.0
+      '@famiglio/vscode-config':
         specifier: 'catalog:'
         version: 2.0.0
       '@types/node':
@@ -851,6 +857,9 @@ packages:
 
   '@famiglio/typescript-config@2.0.0':
     resolution: {integrity: sha512-T+yYezT3So+8CYfW3JrXOfuDZ5aHUyO+hHZlRaU8SoD4Xn8Gq0onHtAOeL/5yMXb6UYLLQ8gjBlX/SIHRLNXXw==}
+
+  '@famiglio/vscode-config@2.0.0':
+    resolution: {integrity: sha512-OnxtxIi7IN93ctiofnQ/B6m9VW8jiKAt7TzUd0OpGJI0+xts36RQUZnv3stF4250h60LFCmWr8qY/3yGDyszOw==}
 
   '@famiglio/vuoto@2.0.0':
     resolution: {integrity: sha512-221dXaDR14acza9tYKPjM1YJzdziveg+wPO/ezNShwrErpOz6M4XOZr2yBF8IjckZpu9Hz1axjKv76xTOShFLg==}
@@ -3234,6 +3243,8 @@ snapshots:
   '@famiglio/shared-spells@2.0.0': {}
 
   '@famiglio/typescript-config@2.0.0': {}
+
+  '@famiglio/vscode-config@2.0.0': {}
 
   '@famiglio/vuoto@2.0.0':
     dependencies:

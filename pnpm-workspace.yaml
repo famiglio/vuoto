@@ -12,6 +12,7 @@ catalog:
   '@famiglio/eslint-plugin': 2.0.0
   '@famiglio/prettier-config': 2.0.0
   '@famiglio/typescript-config': 2.0.0
+  '@famiglio/vscode-config': 2.0.0
   '@types/node': 26.6.11
   'cspell': 10.7.0
   czg: 1.14.1

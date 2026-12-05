@@ -24,6 +24,7 @@
     "@famiglio/eslint-plugin": "catalog:",
     "@famiglio/prettier-config": "catalog:",
     "@famiglio/typescript-config": "catalog:",
+    "@famiglio/vscode-config": "catalog:",
     "@types/node": "catalog:",
     "cspell": "catalog:",
     "czg": "catalog:",
