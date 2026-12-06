@@ -1,8 +1,13 @@
 # vuoto
 
-An empty pnpm and Turborepo monorepo with the Famiglio tooling, ready for packages. _Vuoto_ is Italian for "empty".
+A pnpm and Turborepo monorepo with the Famiglio tooling. _Vuoto_ is Italian for "empty".
 
-It already checks code, formatting, spelling, types, and commit messages. Add apps in `apps/` and packages in `packages/`.
+| Package                                                         | What it is                                                        |
+| --------------------------------------------------------------- | ----------------------------------------------------------------- |
+| [`vuoto`](packages/vuoto/README.md)                             | A command-line tool that finds and fixes invisible Unicode spaces |
+| [`eslint-plugin-vuoto`](packages/eslint-plugin-vuoto/README.md) | The ESLint rules of `vuoto`                                       |
+
+The repository checks code, formatting, spelling, types, and commit messages. Add apps in `apps/` and packages in `packages/`.
 
 ## Get started
 

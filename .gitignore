@@ -1,3 +1,7 @@
 node_modules/
 .turbo/
 dist/
+coverage/
+# Copied by each package's prepack script
+packages/*/LICENSE
+packages/*/schemas/
