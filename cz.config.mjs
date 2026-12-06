@@ -2,6 +2,7 @@
  * @file czg commit prompt configuration for the vuoto monorepo.
  * Documentation: https://cz-git.qbb.sh/config/
  */
+
 import { definePrompt } from 'czg';
 import { config } from '@famiglio/cz-config';
 
