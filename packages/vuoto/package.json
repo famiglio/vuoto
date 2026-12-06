@@ -15,13 +15,13 @@
     "code-quality",
     "cleanup"
   ],
-  "homepage": "https://github.com/famiglio/spellbook#readme",
+  "homepage": "https://github.com/famiglio/vuoto#readme",
   "bugs": {
-    "url": "https://github.com/famiglio/spellbook/issues"
+    "url": "https://github.com/famiglio/vuoto/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/famiglio/spellbook.git",
+    "url": "git+https://github.com/famiglio/vuoto.git",
     "directory": "packages/vuoto"
   },
   "license": "MIT",

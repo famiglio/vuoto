@@ -8,7 +8,7 @@
 [![Flat Config Ready](https://img.shields.io/badge/Flat%20Config-Ready-brightgreen.svg?style=flat-square)](https://eslint.org/docs/latest/use/configure/configuration-files)
 [![TypeScript](https://img.shields.io/badge/TypeScript-Ready-blue.svg?style=flat-square)](https://www.typescriptlang.org)
 
-`eslint-plugin-vuoto` is the official ESLint plugin counterpart to [`vuoto`](https://github.com/famiglio/spellbook/tree/main/packages/vuoto). It provides real-time in-editor diagnostics and automatic formatting for invisible, ambiguous, and deceptive Unicode whitespace characters across your JavaScript and TypeScript files.
+`eslint-plugin-vuoto` is the official ESLint plugin counterpart to [`vuoto`](https://github.com/famiglio/vuoto/tree/main/packages/vuoto). It provides real-time in-editor diagnostics and automatic formatting for invisible, ambiguous, and deceptive Unicode whitespace characters across your JavaScript and TypeScript files.
 
 Invisible zero-width characters, non-breaking spaces, legacy line separators, and unexpected BOM headers silently break compilers, parsers, Git diffs, terminal outputs, and text searches. They can also conceal Trojan Source security vulnerabilities. `eslint-plugin-vuoto` surfaces and eliminates them seamlessly.
 
@@ -203,10 +203,10 @@ export default [
 
 ## Pairing with `vuoto`
 
-| Tool                                                                          | Focus                                | When to Use                                                |
-| :---------------------------------------------------------------------------- | :----------------------------------- | :--------------------------------------------------------- |
-| **`eslint-plugin-vuoto`**                                                     | Real-time JS/TS linting & formatting | Editor feedback, pre-commit lint stages, pull request CI   |
-| **[`vuoto`](https://github.com/famiglio/spellbook/tree/main/packages/vuoto)** | Fast whole-repository cleanup        | Markdown, JSON, YAML, config files, schemas, and codebases |
+| Tool                                                                      | Focus                                | When to Use                                                |
+| :------------------------------------------------------------------------ | :----------------------------------- | :--------------------------------------------------------- |
+| **`eslint-plugin-vuoto`**                                                 | Real-time JS/TS linting & formatting | Editor feedback, pre-commit lint stages, pull request CI   |
+| **[`vuoto`](https://github.com/famiglio/vuoto/tree/main/packages/vuoto)** | Fast whole-repository cleanup        | Markdown, JSON, YAML, config files, schemas, and codebases |
 
 ---
 
