@@ -40,7 +40,7 @@ pnpm lint:check
 
 ## Add a package
 
-1. Create the folder: `packages/<name>` for a package, `apps/<name>` for an app. Name the package `@famiglio/<name>`.
+1. Create the folder: `packages/<name>` for a package, `apps/<name>` for an app. Name the package after the folder, such as `vuoto` in `packages/vuoto`.
 2. Write its `package.json` with the scripts that Turborepo runs: `build`, `lint:types`, and `test`.
 3. Declare each dependency with `catalog:` when the catalog in `pnpm-workspace.yaml` has it. Add a missing version to the catalog first:
 

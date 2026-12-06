@@ -4,14 +4,15 @@ The repository is a pnpm workspace. Turborepo runs the tasks of its packages, an
 
 ## Layout
 
-| Path                  | What it holds                                                                          |
-| --------------------- | -------------------------------------------------------------------------------------- |
-| `apps/`               | Apps that are deployed or run, never installed by others. Create it with the first app |
-| `packages/`           | Packages that apps install or that are published. Empty for now                        |
-| `package.json`        | The private root, `@famiglio/vuoto-workspace`, with the scripts                        |
-| `pnpm-workspace.yaml` | The workspace folders, the catalog of versions, and the pnpm settings                  |
-| `turbo.json`          | The Turborepo tasks                                                                    |
-| `.config/`            | The configuration of the tools that can read it from there                             |
+| Path                  | What it holds                                                                                |
+| --------------------- | -------------------------------------------------------------------------------------------- |
+| `apps/`               | Apps that are deployed or run, never installed by others. Create it with the first app       |
+| `packages/`           | Packages that apps install or that are published: `vuoto` and `eslint-plugin-vuoto`          |
+| `schemas/`            | The JSON and YAML schemas of the `vuoto` configuration, copied into the package by `prepack` |
+| `package.json`        | The private root, `@famiglio/vuoto-workspace`, with the scripts                              |
+| `pnpm-workspace.yaml` | The workspace folders, the catalog of versions, and the pnpm settings                        |
+| `turbo.json`          | The Turborepo tasks                                                                          |
+| `.config/`            | The configuration of the tools that can read it from there                                   |
 
 Each package declares its own dependencies, with versions from the catalog (`catalog:`), and depends on other packages with `workspace:*`.
 
