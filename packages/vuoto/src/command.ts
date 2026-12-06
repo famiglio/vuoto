@@ -95,7 +95,7 @@ ${chalk.bold('Configuration:')}
   Vuoto also respects the root ${chalk.cyanBright('.gitignore')} file. Turn it off with
   ${chalk.cyanBright('"useGitIgnore": false')} in the config or ${chalk.cyanBright('--no-use-gitignore')}.
 
-${chalk.bold('Learn more:')} ${chalk.blueBright('https://github.com/famiglio/spellbook/tree/main/packages/vuoto')}
+${chalk.bold('Learn more:')} ${chalk.blueBright('https://github.com/famiglio/vuoto/tree/main/packages/vuoto')}
 `,
   )
   .action(
