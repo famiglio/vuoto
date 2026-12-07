@@ -50,4 +50,4 @@ The first command installs pnpm. For other ways, see [Installation](docs/install
 
 ## Documentation
 
-See [`docs/`](docs/README.md) for the architecture, the installation, and the standards that the repository applies.
+See [`docs/`](docs/README.md) for the architecture, the installation, the releases, and the standards that the repository applies. To contribute, read [`CONTRIBUTING.md`](CONTRIBUTING.md). To report a vulnerability, read [`SECURITY.md`](SECURITY.md).
