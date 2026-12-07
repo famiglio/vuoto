@@ -33,10 +33,10 @@ catalog:
   eslint: ^10.16.0
   fast-glob: ^3.3.3
   jsonc-parser: ^3.3.1
-  lefthook: ^2.3.1
+  lefthook: ^2.3.2
   prettier: 3.10.1
   smol-toml: ^1.9.1
-  turbo: ^2.11.13
+  turbo: ^2.11.14
   typescript: npm:@typescript/typescript6@^6.0.2
   vitest: ^5.1.2
 
@@ -54,3 +54,15 @@ minimumReleaseAgeExclude:
   - '@famiglio/shared-spells@3.0.0'
   - '@famiglio/typescript-config@3.0.0'
   - '@famiglio/vscode-config@3.0.0'
+  - lefthook-android-arm64@2.3.2
+  - lefthook-darwin-arm64@2.3.2
+  - lefthook-darwin-x64@2.3.2
+  - lefthook-freebsd-arm64@2.3.2
+  - lefthook-freebsd-x64@2.3.2
+  - lefthook-linux-arm64@2.3.2
+  - lefthook-linux-x64@2.3.2
+  - lefthook-openbsd-arm64@2.3.2
+  - lefthook-openbsd-x64@2.3.2
+  - lefthook-windows-arm64@2.3.2
+  - lefthook-windows-x64@2.3.2
+  - lefthook@2.3.2
