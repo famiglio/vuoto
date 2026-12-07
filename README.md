@@ -9,6 +9,21 @@ A pnpm and Turborepo monorepo with the Famiglio tooling. _Vuoto_ is Italian for 
 
 The repository checks code, formatting, spelling, types, and commit messages. Add apps in `apps/` and packages in `packages/`.
 
+## Agent skills
+
+The repository ships [Agent Skills](https://agentskills.io) for coding agents such as Claude Code, Codex, Cursor, and GitHub Copilot:
+
+| Skill                                                                            | What it does                                                                       |
+| -------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| [`normalize-whitespace`](skills/normalize-whitespace/SKILL.md)                   | Finds and fixes invisible Unicode whitespace with the `vuoto` CLI, in hooks and CI |
+| [`configure-eslint-plugin-vuoto`](skills/configure-eslint-plugin-vuoto/SKILL.md) | Sets up the ESLint rules of `eslint-plugin-vuoto`                                  |
+
+Install them in a project with the [`skills`](https://github.com/vercel-labs/skills) command:
+
+```bash
+npx skills add famiglio/vuoto
+```
+
 ## Get started
 
 You need Node.js 26 (see `.nvmrc`) and pnpm 12.26.0 (see `packageManager` in `package.json`).
