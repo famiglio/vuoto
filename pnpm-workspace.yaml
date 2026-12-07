@@ -16,6 +16,7 @@ catalog:
   '@famiglio/commitlint-config': ^2.0.0
   '@famiglio/cspell-config': ^2.0.0
   '@famiglio/cz-config': ^2.0.0
+  '@famiglio/drpx': ^2.0.0
   '@famiglio/editorconfig': ^2.0.0
   '@famiglio/eslint-plugin': ^2.0.0
   '@famiglio/prettier-config': ^2.0.0

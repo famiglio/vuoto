@@ -18,7 +18,14 @@ Choose `major` for a breaking change, `minor` for a new feature, and `patch` for
 
 ## Release
 
-1. Check the plan: `pnpm exec changeset status`.
-2. Bump the versions and write the changelogs on a branch: `GITHUB_TOKEN=$(gh auth token) pnpm exec changeset version`. It deletes the changesets.
-3. Open a pull request with the result, and squash-merge it.
-4. Publish from `main`: `pnpm exec changeset publish`. It also creates the Git tags: push them with `git push --follow-tags`.
+[drpx](https://www.npmjs.com/package/@famiglio/drpx) runs the release with the Changesets engine. Its settings are in `.config/drpx.json`.
+
+1. Switch to an up-to-date `main` with a clean working tree, and sign in to npm: `npm whoami`.
+2. Check the plan: `pnpm release:check`. It is a dry run: it shows the next version, the tag, and the publish commands, and changes nothing.
+3. Release: `GITHUB_TOKEN=$(gh auth token) pnpm release:publish`. drpx:
+   1. runs `changeset version` with the pending changesets. With none, it writes one from the Conventional Commits since the last tag.
+   2. builds the packages.
+   3. commits `chore(release): bump to vX.Y.Z`, creates the tag `vX.Y.Z`, and pushes both to `main`.
+   4. publishes `vuoto`, then `eslint-plugin-vuoto`, with `pnpm publish`, which replaces `workspace:*` with the version.
+
+The push to `main` skips the pull request, so only a repository admin, who can bypass the ruleset, can run the release. If npm asks for a one-time password, drpx prompts for it, or stages the publish and prints the `npm stage approve` command.
