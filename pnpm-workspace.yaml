@@ -20,7 +20,7 @@ catalog:
   '@famiglio/typescript-config': ^2.0.0
   '@famiglio/vscode-config': ^2.0.0
   '@types/node': ^26.6.11
-  '@typescript/native': npm:typescript@7.1.0-beta
+  '@typescript/native': npm:typescript@7.1.0-dev.20261202.1
   '@vitest/coverage-v8': ^5.1.2
   chalk: ^6.0.1
   commander: ^15.1.0
