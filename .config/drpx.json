@@ -1,0 +1,9 @@
+{
+  "$schema": "../node_modules/@famiglio/drpx/schemas/drpx.schema.json",
+  "conventionalCommits": true,
+  "engine": "changeset",
+  "skipBuild": false,
+  "skipGit": false,
+  "skipPublish": false,
+  "allowDirty": false
+}

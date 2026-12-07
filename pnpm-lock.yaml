@@ -204,6 +204,9 @@ catalogs:
     '@famiglio/cz-config':
       specifier: ^2.0.0
       version: 2.0.0
+    '@famiglio/drpx':
+      specifier: ^2.0.0
+      version: 2.0.0
     '@famiglio/editorconfig':
       specifier: ^2.0.0
       version: 2.0.0
@@ -296,6 +299,9 @@ importers:
       '@famiglio/cz-config':
         specifier: 'catalog:'
         version: 2.0.0(czg@1.14.1)
+      '@famiglio/drpx':
+        specifier: 'catalog:'
+        version: 2.0.0
       '@famiglio/editorconfig':
         specifier: 'catalog:'
         version: 2.0.0
@@ -1008,6 +1014,11 @@ packages:
     resolution: {integrity: sha512-aFEf7nCBDmum7zMsaX6wH1xZvvBf725lPrOlUY88sX2KpwOF7DDUIC9Z2L2W68rIZWFZr4zUkw29Wj5mAzekew==}
     peerDependencies:
       czg: ^1.14.1
+
+  '@famiglio/drpx@2.0.0':
+    resolution: {integrity: sha512-11t300oOFrFp7+ZaHugYobKSbBqczsYo6hNgUCIIUsY7ZimH0w2cXB/vRCTmBja1CUrXBBEnYoWeD6m5peGkkQ==}
+    engines: {node: '>=26'}
+    hasBin: true
 
   '@famiglio/editorconfig@2.0.0':
     resolution: {integrity: sha512-JiUvGZiHm0s0FPmX42N0vvUuxHI74yCoavkW43BJV0Ix8orYxm8wod6I4386c7qsBFb//FmjoeanuKEpP4O44Q==}
@@ -4104,6 +4115,11 @@ snapshots:
     dependencies:
       '@famiglio/shared-spells': 2.0.0
       czg: 1.14.1
+
+  '@famiglio/drpx@2.0.0':
+    dependencies:
+      cosmiconfig: 10.0.1
+      jsonc-parser: 3.3.1
 
   '@famiglio/editorconfig@2.0.0': {}
 

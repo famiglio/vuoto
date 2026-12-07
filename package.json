@@ -12,6 +12,8 @@
     "lint:spelling": "cspell --no-progress --no-summary --validate-directives --show-suggestions .",
     "lint:types": "tsc6 -p tsconfig.json && turbo run lint:types",
     "prepare": "lefthook install",
+    "release:check": "drpx --dry-run",
+    "release:publish": "drpx",
     "test": "turbo run test"
   },
   "devDependencies": {
@@ -22,6 +24,7 @@
     "@famiglio/commitlint-config": "catalog:",
     "@famiglio/cspell-config": "catalog:",
     "@famiglio/cz-config": "catalog:",
+    "@famiglio/drpx": "catalog:",
     "@famiglio/editorconfig": "catalog:",
     "@famiglio/eslint-plugin": "catalog:",
     "@famiglio/prettier-config": "catalog:",
