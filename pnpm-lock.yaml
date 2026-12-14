@@ -183,6 +183,9 @@ settings:
 
 catalogs:
   default:
+    '@famiglio/rites':
+      specifier: ^0.6.0
+      version: 0.6.0
     '@famiglio/typescript-config':
       specifier: ^5.1.0
       version: 5.1.0
@@ -255,7 +258,7 @@ importers:
         specifier: ^5.1.0
         version: 5.1.0(prettier@3.10.2)
       '@famiglio/rites':
-        specifier: ^0.6.0
+        specifier: 'catalog:'
         version: 0.6.0
       cspell:
         specifier: ^10.7.0
@@ -285,6 +288,9 @@ importers:
         specifier: workspace:*
         version: link:../vuoto
     devDependencies:
+      '@famiglio/rites':
+        specifier: 'catalog:'
+        version: 0.6.0
       '@famiglio/typescript-config':
         specifier: 'catalog:'
         version: 5.1.0
@@ -325,6 +331,9 @@ importers:
         specifier: 'catalog:'
         version: 1.9.1
     devDependencies:
+      '@famiglio/rites':
+        specifier: 'catalog:'
+        version: 0.6.0
       '@famiglio/typescript-config':
         specifier: 'catalog:'
         version: 5.1.0

@@ -45,7 +45,7 @@
     "@famiglio/git-config": "^5.1.0",
     "@famiglio/ide-config": "^5.1.0",
     "@famiglio/prettier-config": "^5.1.0",
-    "@famiglio/rites": "^0.6.0",
+    "@famiglio/rites": "catalog:",
     "cspell": "^10.7.0",
     "czg": "^1.14.1",
     "eslint": "catalog:",
