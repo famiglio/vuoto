@@ -3,3 +3,9 @@ packages:
   - packages/*
 
 catalog: {}
+
+# DP-13: @famiglio/rites 0.6.0 was installed before pnpm's 1-day release
+# delay passed, because it is published by this team from famiglio/rites.
+# Remove this entry at the next update of @famiglio/rites.
+minimumReleaseAgeExclude:
+  - '@famiglio/rites@0.6.0'
