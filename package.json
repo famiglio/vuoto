@@ -30,7 +30,8 @@
     "test:coverage": "turbo run test:coverage",
     "validate:config:lefthook": "pnpm run .cmd:lefthook validate",
     "validate:config:renovate": "pnpm run .cmd:rites configs renovate --validate",
-    "validate:configs": "pnpm run \"/^validate:config:/\""
+    "validate:configs": "pnpm run \"/^validate:config:/\"",
+    "validate:skills": "pnpm run .cmd:rites skills --validate skills"
   },
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",
