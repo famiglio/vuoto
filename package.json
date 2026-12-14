@@ -46,7 +46,7 @@
     "@famiglio/rites": "^0.6.0",
     "cspell": "^10.7.0",
     "czg": "^1.14.1",
-    "eslint": "^10.17.0",
+    "eslint": "catalog:",
     "lefthook": "^2.3.2",
     "prettier": "3.10.2",
     "turbo": "^2.11.14",
