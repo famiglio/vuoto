@@ -34,7 +34,11 @@ pnpm audit:dependencies          # pnpm audit --audit-level=high
 ```
 
 Write commit messages yourself, following Commitlint; never run
-`pnpm commit`, which waits for answers. The `pre-commit` and `commit-msg`
+`pnpm commit`, which waits for answers. Put the emoji of the type after the
+colon, as `cz.config.mjs` does: `feat: ✨ add a page`. The emoji are feat ✨,
+fix 🐛, docs 📖, style 🎨, refactor 🧹, perf 🚀, test 🧪, build 📦, ci 🤖,
+chore ♻️ and revert 🔙. Pull request titles follow the same rule, because
+they become the squash commit on `main`. The `pre-commit` and `commit-msg`
 hooks of `.config/lefthook.yml` check every commit: never skip them (GC-5).
 
 ## Always
