@@ -19,10 +19,18 @@ the open plan issue, or open one for the new request before you edit files.
 
 ## Commands
 
-The project has no manifest or workflow yet, so it has no install, fix,
-check or test commands. Add them here, taken from `package.json`,
-`pyproject.toml`, `go.mod`, `Cargo.toml` or `.github/workflows/`, when the
-project gets one (AG-2).
+A pnpm workspace run by Turborepo, with `apps/` and `packages/` still empty.
+The commands come from `package.json`:
+
+```sh
+pnpm install --frozen-lockfile   # install
+pnpm build                       # turbo run build
+pnpm lint:types                  # turbo run lint:types
+pnpm test                        # turbo run test
+```
+
+No fix or format check commands exist yet. Add them here when the root
+gets ESLint, Prettier and the other quality checks (AG-2).
 
 ## Always
 
