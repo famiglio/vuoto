@@ -185,11 +185,19 @@ importers:
 
   .:
     devDependencies:
+      '@famiglio/rites':
+        specifier: ^0.6.0
+        version: 0.6.0
       turbo:
         specifier: ^2.11.14
         version: 2.11.14
 
 packages:
+
+  '@famiglio/rites@0.6.0':
+    resolution: {integrity: sha512-y9Sne5fS5MLnk0xI+aNSx5IcpLL/KdoKuXo+y8euK8M4EcVcZ8xve9NjLkXIpFv9CKd0vbGdrr11RPJsP0eV5Q==}
+    engines: {node: '>=26'}
+    hasBin: true
 
   '@turbo/darwin-64@2.11.14':
     resolution: {integrity: sha512-ti7YYdhZf2RemBVwDAl1fp3GfpnmSX/mT6tfMzAroFhg6r/b4fB+bTUGLCH8sHDe4Bg2uy91mM4ASsrc84NDRg==}
@@ -221,11 +229,30 @@ packages:
     cpu: [arm64]
     os: [win32]
 
+  commander@14.0.3:
+    resolution: {integrity: sha512-H+y0Jo/T1RZ9qPP4Eh1pkcQcLRglraJaSLoyOtHxu6AapkjWVCy2Sit1QQ4x3Dng8qDlSsZEet7g5Pq06MvTgw==}
+    engines: {node: '>=20'}
+
+  figlet@1.13.0:
+    resolution: {integrity: sha512-gtv594/YXiGqBNyxnz7OcJkFwJ8VHv8nKPQpg6lKNvkAj3tBVI5rP+sapaTQ96EsBl063MNZMGwCjB80ymcnXA==}
+    engines: {node: '>= 17.0.0'}
+    hasBin: true
+
   turbo@2.11.14:
     resolution: {integrity: sha512-Gbr1JioMrSQDTDOsDiyTslb5SHtmsoG51U9N10umeX/in6wvQL0Ph978WyMR1e4nc6L9j/xPFLdq/wMJRuEHbw==}
     hasBin: true
 
+  yaml@2.9.1:
+    resolution: {integrity: sha512-3NxN8+78OdzbT7C/WjGsyfPAtJaN3FNDsWxv7Y7mcDsT/oOmgW8BpyQQFFBnvZE3j9Y2Sdz1ULFLezL7Eb2yFw==}
+    engines: {node: '>= 14.6'}
+    hasBin: true
+
 snapshots:
+
+  '@famiglio/rites@0.6.0':
+    dependencies:
+      figlet: 1.13.0
+      yaml: 2.9.1
 
   '@turbo/darwin-64@2.11.14':
     optional: true
@@ -245,6 +272,12 @@ snapshots:
   '@turbo/windows-arm64@2.11.14':
     optional: true
 
+  commander@14.0.3: {}
+
+  figlet@1.13.0:
+    dependencies:
+      commander: 14.0.3
+
   turbo@2.11.14:
     optionalDependencies:
       '@turbo/darwin-64': 2.11.14
@@ -253,3 +286,5 @@ snapshots:
       '@turbo/linux-arm64': 2.11.14
       '@turbo/windows-64': 2.11.14
       '@turbo/windows-arm64': 2.11.14
+
+  yaml@2.9.1: {}
