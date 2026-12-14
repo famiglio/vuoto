@@ -12,6 +12,7 @@
     ".cmd:prettier": "prettier --ignore-unknown",
     ".cmd:rites": "rites",
     "apply:settings:ruleset": "pnpm run .cmd:rites settings ruleset --apply",
+    "audit:dependencies": "pnpm audit --audit-level=high",
     "build": "turbo run build",
     "commit": "pnpm run .cmd:czg",
     "fmt:check": "pnpm run .cmd:prettier --check .",
@@ -26,6 +27,7 @@
     "lint+fmt:fix": "pnpm run lint:fix && pnpm run fmt:fix",
     "prepare": "lefthook install && git config --local --replace-all include.path ../.gitconfig '^\\.\\./\\.gitconfig$'",
     "test": "turbo run test",
+    "test:coverage": "turbo run test:coverage",
     "validate:config:lefthook": "pnpm run .cmd:lefthook validate",
     "validate:config:renovate": "pnpm run .cmd:rites configs renovate --validate",
     "validate:configs": "pnpm run \"/^validate:config:/\""
