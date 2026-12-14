@@ -174,7 +174,7 @@ The same config in `package.json`:
 
 Create `.config/vuoto.yml` with `vuoto init`. It does nothing if a config already exists; `vuoto init --force` overwrites `.config/vuoto.yml`.
 
-The package ships JSON and YAML versions of the config schema: [`schemas/vuoto.schema.json`](../../schemas/vuoto.schema.json) and [`schemas/vuoto.schema.yml`](../../schemas/vuoto.schema.yml). The first line of the YAML example points editors that use the YAML language server, such as VS Code with the Red Hat YAML extension, at the installed copy. In a JSON config, set `"$schema": "../node_modules/vuoto/schemas/vuoto.schema.json"` instead.
+The package ships JSON and YAML versions of the config schema: [`schemas/vuoto.schema.json`](./schemas/vuoto.schema.json) and [`schemas/vuoto.schema.yml`](./schemas/vuoto.schema.yml). The first line of the YAML example points editors that use the YAML language server, such as VS Code with the Red Hat YAML extension, at the installed copy. In a JSON config, set `"$schema": "../node_modules/vuoto/schemas/vuoto.schema.json"` instead.
 
 ### Git Integration
 

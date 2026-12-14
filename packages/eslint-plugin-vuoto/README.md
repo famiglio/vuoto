@@ -210,7 +210,7 @@ export default [
 
 ---
 
-The Vuoto config schemas ship with `vuoto`: [JSON](../../schemas/vuoto.schema.json) and [YAML](../../schemas/vuoto.schema.yml).
+The Vuoto config schemas ship with `vuoto`: [JSON](../vuoto/schemas/vuoto.schema.json) and [YAML](../vuoto/schemas/vuoto.schema.yml).
 
 ## License
 
