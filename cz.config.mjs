@@ -11,5 +11,5 @@ import { config } from '@famiglio/cz-config';
  */
 export default definePrompt({
   ...config,
-  // useEmoji: true,
+  useEmoji: true,
 });
