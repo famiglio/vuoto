@@ -108,6 +108,8 @@ jobs:
             const versions = new Set();
             const repositoryUrl = 'git+https://github.com/' + process.env.GITHUB_REPOSITORY + '.git';
             for (const dir of readdirSync('packages')) {
+              // Skip what is not a package folder, such as a .gitkeep file.
+              if (!existsSync('packages/' + dir + '/package.json')) continue;
               const manifest = JSON.parse(readFileSync('packages/' + dir + '/package.json', 'utf8'));
               if (manifest.private === true) continue;
               versions.add(manifest.version);
