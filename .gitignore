@@ -125,3 +125,7 @@ tmp/
 temp/
 *.tmp
 *.temp
+
+# Project: files that prepack copies into the packages
+packages/*/LICENSE
+packages/*/schemas/
