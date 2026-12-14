@@ -68,6 +68,10 @@
           {
             "context": "Validate Configs",
             "integration_id": 15368
+          },
+          {
+            "context": "Validate Skills",
+            "integration_id": 15368
           }
         ],
         "strict_required_status_checks_policy": false
