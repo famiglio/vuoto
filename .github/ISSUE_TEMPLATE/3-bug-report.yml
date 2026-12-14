@@ -1,0 +1,70 @@
+name: Bug report
+description: Report something in vuoto that does not work.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search the [existing issues](https://github.com/famiglio/vuoto/issues) first to check whether this has already been reported. Do not report security vulnerabilities here; [report them privately](https://github.com/famiglio/vuoto/security/advisories/new).
+  - type: dropdown
+    id: package
+    attributes:
+      label: Package or area
+      description: Which package or area has the problem?
+      options:
+        - Workspace / Monorepo root
+        - Packages (packages/)
+        - CI and GitHub (.github/)
+        - Documentation and standards (docs/)
+        - Agent instructions and skills
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Package version
+      description: The version or commit of the affected package (leave blank for the workspace root).
+      placeholder: '0.1.0'
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+      description: Describe what fails and where.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the smallest configuration or command sequence that reproduces the problem.
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: The output, diagnostic, or error. Remove secrets and personal data first.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      value: |
+        - Node.js and pnpm:
+        - Tool version (ESLint / Prettier / TypeScript / CSpell / Commitlint / Git):
+        - OS:
+        - Agent and version (if reporting an agent issue):
+    validations:
+      required: true

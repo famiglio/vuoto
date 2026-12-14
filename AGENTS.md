@@ -27,8 +27,10 @@ pnpm lint+fmt:fix                # fix: ESLint, then Prettier
 pnpm lint+fmt:check              # check: ESLint, types, spelling, formatting
 pnpm lint:types                  # turbo run lint:types
 pnpm test                        # turbo run test
+pnpm test:coverage               # turbo run test:coverage
 pnpm build                       # turbo run build
 pnpm validate:configs            # check the Lefthook and Renovate configs
+pnpm audit:dependencies          # pnpm audit --audit-level=high
 ```
 
 Write commit messages yourself, following Commitlint; never run
