@@ -57,7 +57,7 @@
     "vuoto": "./dist/cli.js"
   },
   "files": [
-    "dist",
+    "dist/**",
     "!**/*.tsbuildinfo",
     "schemas",
     "LICENSE"
