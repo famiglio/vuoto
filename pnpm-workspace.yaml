@@ -1,5 +1,4 @@
 packages:
-  - apps/*
   - packages/*
 
 catalog: {}
@@ -9,3 +8,14 @@ catalog: {}
 # Remove this entry at the next update of @famiglio/rites.
 minimumReleaseAgeExclude:
   - '@famiglio/rites@0.6.0'
+
+# DP-3: install scripts allowed for reviewed packages only. Lefthook's sets
+# up its platform binary.
+allowBuilds:
+  lefthook: true
+
+# Let Prettier find the plugins of @famiglio/prettier-config, which pnpm does
+# not hoist by default.
+publicHoistPattern:
+  - '*prettier-plugin-*'
+  - '@prettier/plugin-*'

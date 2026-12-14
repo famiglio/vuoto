@@ -19,18 +19,21 @@ the open plan issue, or open one for the new request before you edit files.
 
 ## Commands
 
-A pnpm workspace run by Turborepo, with `apps/` and `packages/` still empty.
-The commands come from `package.json`:
+A pnpm workspace run by Turborepo. The commands come from `package.json`:
 
 ```sh
-pnpm install --frozen-lockfile   # install
-pnpm build                       # turbo run build
+pnpm install --frozen-lockfile   # install, and set up the Git hooks and config
+pnpm lint+fmt:fix                # fix: ESLint, then Prettier
+pnpm lint+fmt:check              # check: ESLint, types, spelling, formatting
 pnpm lint:types                  # turbo run lint:types
 pnpm test                        # turbo run test
+pnpm build                       # turbo run build
+pnpm validate:configs            # check the Lefthook and Renovate configs
 ```
 
-No fix or format check commands exist yet. Add them here when the root
-gets ESLint, Prettier and the other quality checks (AG-2).
+Write commit messages yourself, following Commitlint; never run
+`pnpm commit`, which waits for answers. The `pre-commit` and `commit-msg`
+hooks of `.config/lefthook.yml` check every commit: never skip them (GC-5).
 
 ## Always
 
