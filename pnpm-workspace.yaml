@@ -1,7 +1,20 @@
 packages:
   - packages/*
 
-catalog: {}
+catalog:
+  '@famiglio/rites': ^0.6.0
+  '@famiglio/typescript-config': ^5.1.0
+  '@types/node': ^26.6.11
+  '@typescript/native': npm:typescript@7.1.0-beta
+  '@vitest/coverage-v8': ^5.1.2
+  chalk: ^6.0.1
+  commander: ^15.1.0
+  cosmiconfig: ^10.0.1
+  eslint: ^10.17.0
+  fast-glob: ^3.3.3
+  jsonc-parser: ^3.3.1
+  smol-toml: ^1.9.1
+  vitest: ^5.1.2
 
 # DP-13: @famiglio/rites 0.6.0 was installed before pnpm's 1-day release
 # delay passed, because it is published by this team from famiglio/rites.

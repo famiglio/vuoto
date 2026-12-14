@@ -1,0 +1,96 @@
+{
+  "name": "vuoto",
+  "version": "2.0.0",
+  "private": false,
+  "description": "Modern whitespace normalizer CLI with enhanced output and developer experience - cut the noise, clean the void",
+  "keywords": [
+    "whitespace",
+    "normalizer",
+    "unicode",
+    "zero-width",
+    "non-breaking-space",
+    "cli",
+    "formatter",
+    "linter",
+    "code-quality",
+    "cleanup"
+  ],
+  "homepage": "https://github.com/famiglio/vuoto#readme",
+  "bugs": {
+    "url": "https://github.com/famiglio/vuoto/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/famiglio/vuoto.git",
+    "directory": "packages/vuoto"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Davide Di Criscito",
+    "email": "info@dcdavidev.me",
+    "url": "https://dcdavidev.me"
+  },
+  "type": "module",
+  "exports": {
+    "./package.json": "./package.json",
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./cli": {
+      "types": "./dist/command.d.ts",
+      "import": "./dist/command.js",
+      "default": "./dist/command.js"
+    },
+    "./consts": {
+      "types": "./dist/consts.d.ts",
+      "import": "./dist/consts.js",
+      "default": "./dist/consts.js"
+    },
+    "./schema.json": "./schemas/vuoto.schema.json"
+  },
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "vuoto": "./dist/cli.js"
+  },
+  "files": [
+    "dist/**",
+    "!**/*.tsbuildinfo",
+    "schemas/**",
+    "LICENSE"
+  ],
+  "scripts": {
+    ".cmd:rites": "rites",
+    ".cmd:tsc": "tsc",
+    ".cmd:vitest": "vitest",
+    "build": "pnpm run .cmd:tsc -p tsconfig.build.json",
+    "lint:types": "pnpm run .cmd:tsc -p tsconfig.json && pnpm run .cmd:tsc -p tests",
+    "prepack": "pnpm run .cmd:rites fcp -f ../../LICENSE -t .",
+    "preview:pack": "pnpm pack --dry-run",
+    "test": "pnpm run .cmd:vitest run",
+    "test:coverage": "pnpm run .cmd:vitest run --coverage",
+    "test:watch": "pnpm run .cmd:vitest"
+  },
+  "dependencies": {
+    "chalk": "catalog:",
+    "commander": "catalog:",
+    "cosmiconfig": "catalog:",
+    "fast-glob": "catalog:",
+    "jsonc-parser": "catalog:",
+    "smol-toml": "catalog:"
+  },
+  "devDependencies": {
+    "@famiglio/rites": "catalog:",
+    "@famiglio/typescript-config": "catalog:",
+    "@types/node": "catalog:",
+    "@typescript/native": "catalog:",
+    "@vitest/coverage-v8": "catalog:",
+    "vitest": "catalog:"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

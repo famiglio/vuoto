@@ -30,8 +30,12 @@ pnpm test                        # turbo run test
 pnpm test:coverage               # turbo run test:coverage
 pnpm build                       # turbo run build
 pnpm validate:configs            # check the Lefthook and Renovate configs
+pnpm validate:skills             # check skills/ with rites
 pnpm audit:dependencies          # pnpm audit --audit-level=high
 ```
+
+The packages are `vuoto` (the CLI and library) and `eslint-plugin-vuoto`, in
+`packages/`. The skills for their users are in `skills/`.
 
 Write commit messages yourself, following Commitlint; never run
 `pnpm commit`, which waits for answers. Put the emoji of the type after the

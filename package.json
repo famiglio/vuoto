@@ -26,11 +26,13 @@
     "lint+fmt:check": "pnpm run lint:check && pnpm run fmt:check",
     "lint+fmt:fix": "pnpm run lint:fix && pnpm run fmt:fix",
     "prepare": "lefthook install && git config --local --replace-all include.path ../.gitconfig '^\\.\\./\\.gitconfig$'",
+    "sync:license": "pnpm run .cmd:rites fcp -f LICENSE -t 'packages/*'",
     "test": "turbo run test",
     "test:coverage": "turbo run test:coverage",
     "validate:config:lefthook": "pnpm run .cmd:lefthook validate",
     "validate:config:renovate": "pnpm run .cmd:rites configs renovate --validate",
-    "validate:configs": "pnpm run \"/^validate:config:/\""
+    "validate:configs": "pnpm run \"/^validate:config:/\"",
+    "validate:skills": "pnpm run .cmd:rites skills --validate skills"
   },
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",
@@ -43,10 +45,10 @@
     "@famiglio/git-config": "^5.1.0",
     "@famiglio/ide-config": "^5.1.0",
     "@famiglio/prettier-config": "^5.1.0",
-    "@famiglio/rites": "^0.6.0",
+    "@famiglio/rites": "catalog:",
     "cspell": "^10.7.0",
     "czg": "^1.14.1",
-    "eslint": "^10.17.0",
+    "eslint": "catalog:",
     "lefthook": "^2.3.2",
     "prettier": "3.10.2",
     "turbo": "^2.11.14",
