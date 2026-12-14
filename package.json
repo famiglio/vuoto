@@ -3,17 +3,55 @@
   "version": "0.0.0",
   "private": true,
   "type": "module",
-  "engines": {
-    "node": ">=26"
-  },
-  "packageManager": "pnpm@12.29.0",
   "scripts": {
+    ".cmd:commitlint": "commitlint --verbose",
+    ".cmd:cspell": "cspell --no-progress --no-summary --validate-directives --show-suggestions",
+    ".cmd:czg": "czg",
+    ".cmd:eslint": "eslint --no-warn-ignored",
+    ".cmd:lefthook": "lefthook",
+    ".cmd:prettier": "prettier --ignore-unknown",
+    ".cmd:rites": "rites",
+    "apply:settings:ruleset": "pnpm run .cmd:rites settings ruleset --apply",
     "build": "turbo run build",
+    "commit": "pnpm run .cmd:czg",
+    "fmt:check": "pnpm run .cmd:prettier --check .",
+    "fmt:fix": "pnpm run .cmd:prettier --write .",
+    "lint:check": "pnpm run lint:code && pnpm run lint:types && pnpm run lint:spelling",
+    "lint:code": "pnpm run .cmd:eslint .",
+    "lint:commits": "pnpm run .cmd:commitlint",
+    "lint:fix": "pnpm run .cmd:eslint --fix .",
+    "lint:spelling": "pnpm run .cmd:cspell .",
     "lint:types": "turbo run lint:types",
-    "test": "turbo run test"
+    "lint+fmt:check": "pnpm run lint:check && pnpm run fmt:check",
+    "lint+fmt:fix": "pnpm run lint:fix && pnpm run fmt:fix",
+    "prepare": "lefthook install && git config --local --replace-all include.path ../.gitconfig '^\\.\\./\\.gitconfig$'",
+    "test": "turbo run test",
+    "validate:config:lefthook": "pnpm run .cmd:lefthook validate",
+    "validate:config:renovate": "pnpm run .cmd:rites configs renovate --validate",
+    "validate:configs": "pnpm run \"/^validate:config:/\""
   },
   "devDependencies": {
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@commitlint/types": "^21.3.0",
+    "@famiglio/commitlint-config": "^5.1.0",
+    "@famiglio/cspell-config": "^5.1.0",
+    "@famiglio/cz-config": "^5.1.0",
+    "@famiglio/eslint-plugin": "^5.1.0",
+    "@famiglio/git-config": "^5.1.0",
+    "@famiglio/ide-config": "^5.1.0",
+    "@famiglio/prettier-config": "^5.1.0",
     "@famiglio/rites": "^0.6.0",
-    "turbo": "^2.11.14"
+    "cspell": "^10.7.0",
+    "czg": "^1.14.1",
+    "eslint": "^10.17.0",
+    "lefthook": "^2.3.2",
+    "prettier": "3.10.2",
+    "turbo": "^2.11.14",
+    "typescript": "npm:@typescript/typescript6@^6.0.2"
+  },
+  "packageManager": "pnpm@12.29.0",
+  "engines": {
+    "node": ">=26"
   }
 }
