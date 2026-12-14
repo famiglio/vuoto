@@ -2,6 +2,8 @@ packages:
   - packages/*
 
 catalog:
+  '@changesets/changelog-github': ^2.0.1
+  '@changesets/cli': ^3.2.0
   '@famiglio/rites': ^0.6.0
   '@famiglio/typescript-config': ^5.1.0
   '@types/node': ^26.6.11

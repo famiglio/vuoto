@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    ".cmd:changeset": "changeset",
     ".cmd:commitlint": "commitlint --verbose",
     ".cmd:cspell": "cspell --no-progress --no-summary --validate-directives --show-suggestions",
     ".cmd:czg": "czg",
@@ -11,9 +12,12 @@
     ".cmd:lefthook": "lefthook",
     ".cmd:prettier": "prettier --ignore-unknown",
     ".cmd:rites": "rites",
+    ".script:apply-release-environments": "node scripts/apply-release-environments.ts",
+    "apply:settings:environments": "pnpm run .script:apply-release-environments",
     "apply:settings:ruleset": "pnpm run .cmd:rites settings ruleset --apply",
     "audit:dependencies": "pnpm audit --audit-level=high",
     "build": "turbo run build",
+    "changeset": "pnpm run .cmd:changeset",
     "commit": "pnpm run .cmd:czg",
     "fmt:check": "pnpm run .cmd:prettier --check .",
     "fmt:fix": "pnpm run .cmd:prettier --write .",
@@ -26,6 +30,8 @@
     "lint+fmt:check": "pnpm run lint:check && pnpm run fmt:check",
     "lint+fmt:fix": "pnpm run lint:fix && pnpm run fmt:fix",
     "prepare": "lefthook install && git config --local --replace-all include.path ../.gitconfig '^\\.\\./\\.gitconfig$'",
+    "preview:packs": "turbo run preview:pack",
+    "release:version": "pnpm run .cmd:changeset version && pnpm run fmt:fix",
     "sync:license": "pnpm run .cmd:rites fcp -f LICENSE -t 'packages/*'",
     "test": "turbo run test",
     "test:coverage": "turbo run test:coverage",
@@ -35,6 +41,8 @@
     "validate:skills": "pnpm run .cmd:rites skills --validate skills"
   },
   "devDependencies": {
+    "@changesets/changelog-github": "catalog:",
+    "@changesets/cli": "catalog:",
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
     "@commitlint/types": "^21.3.0",

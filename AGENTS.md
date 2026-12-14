@@ -31,11 +31,17 @@ pnpm test:coverage               # turbo run test:coverage
 pnpm build                       # turbo run build
 pnpm validate:configs            # check the Lefthook and Renovate configs
 pnpm validate:skills             # check skills/ with rites
+pnpm preview:packs               # build and show the contents of each package
 pnpm audit:dependencies          # pnpm audit --audit-level=high
 ```
 
 The packages are `vuoto` (the CLI and library) and `eslint-plugin-vuoto`, in
 `packages/`. The skills for their users are in `skills/`.
+
+Add a changeset to each pull request that changes a package for its users:
+write the file in `.changeset/` by hand, as [releasing](docs/releasing.md)
+shows, since `pnpm changeset` waits for answers. Never version, tag or
+publish yourself (RL-15).
 
 Write commit messages yourself, following Commitlint; never run
 `pnpm commit`, which waits for answers. Put the emoji of the type after the
